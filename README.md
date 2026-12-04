@@ -1,4 +1,4 @@
-# muzey-layihe 
+# muzey-layihe. 
 html dosyalari
 XIX əsrin sonu-XX əsrin əvvəllərində yaşamış məşhur sahibkar, mesenat Hacı Zeynalabdin Tağıyev Bakıda, İçəri şəhərdə, başmaqçı Məhəmmədtağı Tağıyev və onun həyat yoldaşı Umxanımın ailəsində dünyaya göz açmışdır. Bir ehtimala əsasən o, 1823-cü, digərinə, daha etibarlısına görə isə, 1838-ci ildə anadan olmuşdur. Hələ uşaq ikən Zeynalabdin anasını itirmiş və atasının himayəsində yaşamışdır. İkinci nikahdan atasının daha beş övladı dünyaya gəlir. Ailəsinə kömək məqsədilə balaca Zeynalabdin tikintidə çalışır, gündə 5-6 qəpik pul qazanırdı. Artıq 15 yaşına çatdıqda, o, bənnaçı sənətini mənimsəyir.
 
